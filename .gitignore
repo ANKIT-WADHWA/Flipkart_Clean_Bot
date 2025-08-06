@@ -1,0 +1,12 @@
+echo flipkart_cookies.json>>.gitignore
+echo flipkart_session/>>.gitignore
+echo flipkart_unique_brands.csv>>.gitignore
+echo flipkart_subcategories.csv>>.gitignore
+echo __pycache__/>>.gitignore
+echo *.pyc>>.gitignore
+flipkart_cookies.json
+flipkart_session/
+flipkart_unique_brands.csv
+flipkart_subcategories.csv
+__pycache__/
+*.pyc
